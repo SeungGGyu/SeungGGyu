@@ -3,7 +3,7 @@
 ### 💁🏻‍♂️ About Me
 
 - B.S. in Industrial Information System Engineering, Seoul National University of Science & Technology(2020.03 ~ 2026.02)
-- Undergraduate Researcher @ DDUA Lab (Data-Driven User Analysis Lab)  
+
 
 ### 🔎 Interests
 
@@ -28,6 +28,7 @@
 
 | Period           | Affiliation                            | Role                         |
 |------------------|-----------------------------------------|------------------------------|
+| 2026.01 ~ 2026.02   | ETRI (Electronics and Telecommunications Research Institute) | Research Intern       |
 | 2025.06 ~ 2025.12 | INTERX (GenAI R&D Team)                | Data Scientist Intern        |
 | 2024.06 ~ 2025.06 | SeoulTech @ DDUA Lab                   | Undergraduate Researcher     |
 | 2023.05 ~ 2023.12 | Daewon International Middle School     | Middle School Math Tutor     |
