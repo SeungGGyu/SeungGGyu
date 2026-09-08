@@ -2,7 +2,8 @@
 
 ### 💁🏻‍♂️ About Me
 
-- B.S. in Industrial Information System Engineering, Seoul National University of Science & Technology(2020.03 ~ 2026.02)
+- M.S. in Defense Artificial Intelligence Applications, Seoul National University of Science & Technology (2026.09 ~ Present)
+- B.S. in Industrial Information System Engineering, Seoul National University of Science & Technology(2020.03 ~ 2026.08)
 
 
 ### 🔎 Interests
@@ -12,7 +13,7 @@
 - Multimodal Learning  
 - Data Analysis Contests & AI Competitions  
 
-### 🏆 Awards & Competitions
+### 🏆 Awards 
 
 🥉 `[3rd Place] in Real Estate Fraudulent Listing Classification Hackathon (Dacon)` (Mar. 2025)  
 | Task : Built a machine learning model to detect fraudulent real estate listings using structured/tabular data. [Competition link](https://dacon.io/competitions/open/236439/overview/description)
@@ -28,6 +29,7 @@
 
 | Period           | Affiliation                            | Role                         |
 |------------------|-----------------------------------------|------------------------------|
+| 2026.07 ~ 2026.08 | KETI (Korea Electronics Technology Institute) | Researcher |
 | 2026.01 ~ 2026.02   | ETRI (Electronics and Telecommunications Research Institute) | Research Intern       |
 | 2025.06 ~ 2025.12 | INTERX (GenAI R&D Team)                | Data Scientist Intern        |
 | 2024.06 ~ 2025.06 | SeoulTech @ DDUA Lab                   | Undergraduate Researcher     |
