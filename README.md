@@ -5,6 +5,7 @@
 - M.S. in Defense Artificial Intelligence Applications, Seoul National University of Science & Technology (2026.09 ~ Present)
 - B.S. in Industrial Information Systems Engineering, Seoul National University of Science & Technology (2020.03 ~ 2026.08)
 
+<br>
 
 ### ✨ Experience
 
@@ -16,18 +17,21 @@
 | 2024.06 ~ 2025.06 | SeoulTech @ DDUA Lab (Data Driven User Analysis Lab)          | Undergraduate Researcher |
 | 2023.05 ~ 2023.12 | Daewon International Middle School                            | Middle School Math Tutor |
 
+<br>
 
 ### 📝 Publications
 
 1. **이승규**, 이수민, 박현호, 권은정, 이민정, "사이버범죄 수사를 위한 도메인 특화 멀티모달 임베딩 기반 통합 검색 시스템", *대한산업공학회지*, Vol. 52, No. 5, pp. 447–469, 2026.10.
 2. Jiwon Park, **Seunggyu Lee**, Younghoon Lee, "FairDITA: Disentangled Image-Text Alignment for Fair Skin Cancer Diagnosis", *Journal of Imaging Informatics in Medicine*, 2025.09.
 
+<br>
 
 ### 💡 Patents
 
 - 객체 영역별 압축 및 관계 대표 토큰을 이용한 다중 벡터 비전-언어 검색 방법 및 장치 (App. No. 10-2026-0243083, 2026.11)
 - 에이전틱 아키텍처 기반 멀티모달 범죄 증거물 자동 전처리, 분석 및 시맨틱 검색 시스템 (App. No. 10-2026-0034229, 2026.02)
 
+<br>
 
 ### 🚀 Projects
 
@@ -37,6 +41,7 @@
 | 2025.07 ~ 2025.09 | Autonomous Agentic RAG System for Internal Regulation        | GenAI R&D project at INTERX · Built an Agentic RAG pipeline with LangFlow, Vector DB, and MCP tools, enabling multi-step reasoning and dynamic tool execution to automate regulation inquiries |
 | 2025.03 ~ 2025.12 | Luxury Car User Behavior Analysis & UX Scenario Tool         | Industry-academia collaboration with Hyundai Motor Company · Developed a luxury car UX scenario generation tool through big data analysis of user behavior characteristics |
 
+<br>
 
 ### 🏆 Awards & Honors
 
@@ -54,6 +59,7 @@
 - Academic Excellence Scholarship, Boeun County Scholarship Foundation (May 2024, May 2025)
 - Academic Excellence Scholarship (Mar. 2024, Mar. 2025)
 
+<br>
 
 ### 📜 Certifications
 
