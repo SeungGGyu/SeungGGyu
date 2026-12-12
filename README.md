@@ -6,13 +6,15 @@
 - B.S. in Industrial Information Systems Engineering, Seoul National University of Science & Technology (2020.03 ~ 2026.08)
 
 
+### ✨ Experience
 
-### 🔎 Interests
-
-- Multimodal Learning 
-- Visual Document Retrieval
-- Self-supervised Learning  
-- Data Analysis Contests & AI Competitions
+| Period            | Affiliation                                                   | Role                     |
+|-------------------|---------------------------------------------------------------|--------------------------|
+| 2026.07 ~ 2026.08 | KETI (Korea Electronics Technology Institute)                 | Researcher               |
+| 2026.01 ~ 2026.02 | ETRI (Electronics and Telecommunications Research Institute)  | Research Intern          |
+| 2025.06 ~ 2025.12 | INTERX (GenAI R&D Team)                                       | Data Scientist Intern    |
+| 2024.06 ~ 2025.06 | SeoulTech @ DDUA Lab (Data Driven User Analysis Lab)          | Undergraduate Researcher |
+| 2023.05 ~ 2023.12 | Daewon International Middle School                            | Middle School Math Tutor |
 
 
 ### 📝 Publications
@@ -25,17 +27,6 @@
 
 - 객체 영역별 압축 및 관계 대표 토큰을 이용한 다중 벡터 비전-언어 검색 방법 및 장치 (App. No. 10-2026-0243083, 2026.11)
 - 에이전틱 아키텍처 기반 멀티모달 범죄 증거물 자동 전처리, 분석 및 시맨틱 검색 시스템 (App. No. 10-2026-0034229, 2026.02)
-
-
-### ✨ Experience
-
-| Period            | Affiliation                                                   | Role                     |
-|-------------------|---------------------------------------------------------------|--------------------------|
-| 2026.07 ~ 2026.08 | KETI (Korea Electronics Technology Institute)                 | Researcher               |
-| 2026.01 ~ 2026.02 | ETRI (Electronics and Telecommunications Research Institute)  | Research Intern          |
-| 2025.06 ~ 2025.12 | INTERX (GenAI R&D Team)                                       | Data Scientist Intern    |
-| 2024.06 ~ 2025.06 | SeoulTech @ DDUA Lab (Data Driven User Analysis Lab)          | Undergraduate Researcher |
-| 2023.05 ~ 2023.12 | Daewon International Middle School                            | Middle School Math Tutor |
 
 
 ### 🚀 Projects
