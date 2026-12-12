@@ -54,6 +54,8 @@
 🥇 `[Top Award] 2024 Nowon-gu Youth Big Data Utilization Contest` (Oct. 2024)  
 | Task : Proposed an MCLP-based solution for improving public access to midnight pharmacies. [Repo link](https://github.com/SeungGGyu/Nowon-2024-Youth-Big-Data-Contest)
 
+<br>
+
 🎓 **Scholarships & Honors**
 - Academic Excellence Award, Seoul National University of Science and Technology (Aug. 2026)
 - Academic Excellence Scholarship, Boeun County Scholarship Foundation (May 2024, May 2025)
