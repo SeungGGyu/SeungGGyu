@@ -1,5 +1,7 @@
 ### 🙌 Seunggyu Lee 🙌
 
+<br>
+
 ### 💁🏻‍♂️ About Me
 
 - M.S. in Defense Artificial Intelligence Applications, Seoul National University of Science & Technology (2026.09 ~ Present)
